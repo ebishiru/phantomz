@@ -96,6 +96,7 @@ import Boss31MechC from "../mechanics/Boss31MechC";
 import Boss32MechA from "../mechanics/Boss32MechA";
 import Boss32MechB from "../mechanics/Boss32MechB";
 import Boss32MechC from "../mechanics/Boss32MechC";
+import Boss33MechA from "../mechanics/Boss33MechA";
 
 export const Bosses = [
 
@@ -468,30 +469,30 @@ export const Bosses = [
     },
 
     //BLIGHT BOSSES
-    {
-        name: "Grizzly",
-        level: "blight",
-        spriteKey: "boss31",
-        speed: 80,
-        hurtRadius: 65,
-        mechanics: [
-            Boss31MechA,
-            Boss31MechB,
-            Boss31MechC,
-        ]
-    },
-    {
-        name: "Treant",
-        level: "blight",
-        spriteKey: "boss32",
-        speed: 40,
-        hurtRadius: 65,
-        mechanics: [
-            Boss32MechA,
-            Boss32MechB,
-            Boss32MechC,
-        ]
-    },
+    // {
+    //     name: "Grizzly",
+    //     level: "blight",
+    //     spriteKey: "boss31",
+    //     speed: 80,
+    //     hurtRadius: 65,
+    //     mechanics: [
+    //         Boss31MechA,
+    //         Boss31MechB,
+    //         Boss31MechC,
+    //     ]
+    // },
+    // {
+    //     name: "Treant",
+    //     level: "blight",
+    //     spriteKey: "boss32",
+    //     speed: 40,
+    //     hurtRadius: 65,
+    //     mechanics: [
+    //         Boss32MechA,
+    //         Boss32MechB,
+    //         Boss32MechC,
+    //     ]
+    // },
     {
         name: "Imp",
         level: "blight",
@@ -499,7 +500,7 @@ export const Bosses = [
         speed: 110,
         hurtRadius: 55,
         mechanics: [
-            Boss32MechA,
+            Boss33MechA,
         ]
     },
 ]
