@@ -148,6 +148,7 @@ export default class PreloadScene extends Phaser.Scene {
     loadStatusIcons() {
         this.load.image("clockwise-icon", "./assets/clockwise-icon.png")
         this.load.image("counterclockwise-icon", "./assets/counterclockwise-icon.png")
+        this.load.image("lookaway-icon", "./assets/lookaway-icon.png")
     }
 
     loadEnvironment() {
