@@ -471,30 +471,30 @@ export const Bosses = [
     },
 
     //BLIGHT BOSSES
-    // {
-    //     name: "Grizzly",
-    //     level: "blight",
-    //     spriteKey: "boss31",
-    //     speed: 80,
-    //     hurtRadius: 65,
-    //     mechanics: [
-    //         Boss31MechA,
-    //         Boss31MechB,
-    //         Boss31MechC,
-    //     ]
-    // },
-    // {
-    //     name: "Treant",
-    //     level: "blight",
-    //     spriteKey: "boss32",
-    //     speed: 40,
-    //     hurtRadius: 65,
-    //     mechanics: [
-    //         Boss32MechA,
-    //         Boss32MechB,
-    //         Boss32MechC,
-    //     ]
-    // },
+    {
+        name: "Grizzly",
+        level: "blight",
+        spriteKey: "boss31",
+        speed: 80,
+        hurtRadius: 65,
+        mechanics: [
+            Boss31MechA,
+            Boss31MechB,
+            Boss31MechC,
+        ]
+    },
+    {
+        name: "Treant",
+        level: "blight",
+        spriteKey: "boss32",
+        speed: 40,
+        hurtRadius: 65,
+        mechanics: [
+            Boss32MechA,
+            Boss32MechB,
+            Boss32MechC,
+        ]
+    },
     {
         name: "Imp",
         level: "blight",

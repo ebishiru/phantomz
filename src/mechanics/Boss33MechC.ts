@@ -205,6 +205,10 @@ export default class Boss33MechC extends BossMechanic {
             player.takeDamage(this.config.damage)
 
             check.remove()
+            const overlapIndex = this.minionOverlaps.indexOf(overlap)
+            if (overlapIndex > -1) {
+                this.minionOverlaps.splice(overlapIndex, 1)
+            }
             overlap.destroy()
 
             const index = this.minions.indexOf(minion)
