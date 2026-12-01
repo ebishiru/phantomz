@@ -62,7 +62,6 @@ export default class Boss33MechB extends BossMechanic {
         })
 
         this.scene.time.delayedCall(this.config.castTime, () => {
-            if (!this.boss || this.boss.health <= 0 || !this.active) return
             if (this.pickups.length === 0) return
 
             //Deal damage to player if there are pickups remaining
@@ -84,5 +83,6 @@ export default class Boss33MechB extends BossMechanic {
         this.pickups.forEach((pickup) => {
             pickup.destroy()
         })
+        this.pickups = []
     }
 }

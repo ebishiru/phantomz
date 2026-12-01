@@ -8,7 +8,7 @@ export default class Boss33MechA extends BossMechanic {
         id: "plus-cross-alt-set-location",
         name: "T-rune detonation",
         castTime: 1000,
-        castDuration: 2000,
+        castDuration: 1900,
         cooldown: 2000,
         showCastBar: true,
         damage: 20,
@@ -86,7 +86,7 @@ export default class Boss33MechA extends BossMechanic {
                 this.lineTelegraphs.push(lineTelegraph)
             }
 
-            this.scene.time.delayedCall(1000, () => {
+            this.scene.time.delayedCall(this.config.castDuration - this.config.castTime, () => {
                 if (!this.boss || this.boss.health <= 0 || !this.active) return
 
                 //Check hit for each line telegraph
