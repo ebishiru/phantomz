@@ -65,6 +65,7 @@ export default class PreloadScene extends Phaser.Scene {
         this.load.image("boss18-clone", "./assets/boss18-clone.png");
         this.load.image("boss24-minion", "./assets/boss24-minion.png");
         this.load.image("boss29-minion", "./assets/boss29-minion.png");
+        this.load.image("boss33-pickup", "./assets/boss33-pickup.png");
     }
 
     loadSkills() {
