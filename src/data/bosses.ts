@@ -510,16 +510,88 @@ export const Bosses = [
     //         Boss33MechC,
     //     ]
     // },
+    // {
+    //     name: "Beholder",
+    //     level: "blight",
+    //     spriteKey: "boss34",
+    //     speed: 80,
+    //     hurtRadius: 60,
+    //     mechanics: [
+    //         Boss34MechA,
+    //         Boss34MechB,
+    //         Boss34MechC,
+    //     ]
+    // },
     {
-        name: "Beholder",
+        name: "Green Knight",
         level: "blight",
-        spriteKey: "boss34",
+        spriteKey: "boss35",
+        speed: 100,
+        hurtRadius: 70,
+        mechanics: [
+            // Boss35MechA,
+            // Boss35MechB,
+            // Boss35MechC,
+        ]
+    },
+    {
+        name: "Bear King",
+        level: "blight",
+        spriteKey: "boss36",
+        speed: 90,
+        hurtRadius: 65,
+        mechanics: [
+            // Boss36MechA,
+            // Boss36MechB,
+            // Boss36MechC,
+        ]
+    },
+    {
+        name: "Elderbark",
+        level: "blight",
+        spriteKey: "boss37",
+        speed: 40,
+        hurtRadius: 60,
+        mechanics: [
+            // Boss37MechA,
+            // Boss37MechB,
+            // Boss37MechC,
+        ]
+    },
+    {
+        name: "Devilspawn",
+        level: "blight",
+        spriteKey: "boss38",
+        speed: 115,
+        hurtRadius: 60,
+        mechanics: [
+            // Boss38MechA,
+            // Boss38MechB,
+            // Boss38MechC,
+        ]
+    },
+    {
+        name: "Overlord",
+        level: "blight",
+        spriteKey: "boss39",
+        speed: 80,
+        hurtRadius: 50,
+        mechanics: [
+            // Boss39MechA,
+            // Boss39MechB,
+            // Boss39MechC,
+        ]
+    },
+    {
+        name: "Elder Knight",
+        level: "blight",
+        spriteKey: "boss40",
         speed: 80,
         hurtRadius: 60,
         mechanics: [
-            Boss34MechA,
-            Boss34MechB,
-            Boss34MechC,
+            // Boss40MechA,
+            // Boss40MechB,
+            // Boss40MechC,
         ]
     },
 ]
