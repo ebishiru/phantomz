@@ -5,7 +5,7 @@ export default class Boss34MechA extends BossMechanic {
 
     config = {
         id: "look-away-eye",
-        name: "Doom Gaze",
+        name: "Evil Gaze",
         castTime: 1200,
         castDuration: 1200,
         cooldown: 2000,
@@ -36,17 +36,42 @@ export default class Boss34MechA extends BossMechanic {
             ease: "Back.Out",
             onComplete: () => {
                 //Add lookaway icon
-                const lookawayIcon = this.scene.add.sprite(spawnX, spawnY, "lookaway-icon")
+                const lookawayIcon = this.scene.add.sprite(spawnX, spawnY - 40, "lookaway-icon")
                 lookawayIcon.setOrigin(0.5, 0.5)
                 lookawayIcon.setScale(1.5)
                 lookawayIcon.setDepth(20)
 
-                this.scene.time.delayedCall(this.config.castDuration - this.config.castTime, () => {
+                this.scene.time.delayedCall(this.config.castDuration, () => {
                     lookawayIcon.destroy()
                 })
             }
         })
 
         //Check if looking at source
+        this.scene.time.delayedCall(this.config.castTime, () => {
+            if (!this.active || !this.boss) {
+                source.destroy()
+                return
+            }
+
+            const playerAngle = Phaser.Math.Angle.Between(this.player.x, this.player.y, source.x, source.y)
+            const playerRotation = Math.atan2(this.player.facing.y, this.player.facing.x)
+            const angleDifference = Phaser.Math.Angle.Wrap(playerAngle - playerRotation)
+        
+            if (Math.abs(angleDifference) < Phaser.Math.DegToRad(90)) {
+                //Player is looking at the source, apply damage
+                this.player.takeDamage(this.config.damage)
+            }
+
+            this.scene.tweens.add({
+                targets: source,
+                alpha: { from: 1, to: 0},
+                duration: 400,
+                ease: "Back.In",
+                onComplete: () => {
+                    source.destroy()
+                }
+            })
+        })
     }
 }

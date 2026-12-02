@@ -99,6 +99,8 @@ import Boss32MechC from "../mechanics/Boss32MechC";
 import Boss33MechA from "../mechanics/Boss33MechA";
 import Boss33MechB from "../mechanics/Boss33MechB";
 import Boss33MechC from "../mechanics/Boss33MechC";
+import Boss34MechA from "../mechanics/Boss34MechA";
+import Boss34MechB from "../mechanics/Boss34MechB";
 
 export const Bosses = [
 
@@ -471,40 +473,51 @@ export const Bosses = [
     },
 
     //BLIGHT BOSSES
+    // {
+    //     name: "Grizzly",
+    //     level: "blight",
+    //     spriteKey: "boss31",
+    //     speed: 80,
+    //     hurtRadius: 65,
+    //     mechanics: [
+    //         Boss31MechA,
+    //         Boss31MechB,
+    //         Boss31MechC,
+    //     ]
+    // },
+    // {
+    //     name: "Treant",
+    //     level: "blight",
+    //     spriteKey: "boss32",
+    //     speed: 40,
+    //     hurtRadius: 65,
+    //     mechanics: [
+    //         Boss32MechA,
+    //         Boss32MechB,
+    //         Boss32MechC,
+    //     ]
+    // },
+    // {
+    //     name: "Imp",
+    //     level: "blight",
+    //     spriteKey: "boss33",
+    //     speed: 110,
+    //     hurtRadius: 55,
+    //     mechanics: [
+    //         Boss33MechA,
+    //         Boss33MechB,
+    //         Boss33MechC,
+    //     ]
+    // },
     {
-        name: "Grizzly",
+        name: "Beholder",
         level: "blight",
-        spriteKey: "boss31",
+        spriteKey: "boss34",
         speed: 80,
-        hurtRadius: 65,
+        hurtRadius: 60,
         mechanics: [
-            Boss31MechA,
-            Boss31MechB,
-            Boss31MechC,
+            Boss34MechA,
+            Boss34MechB
         ]
-    },
-    {
-        name: "Treant",
-        level: "blight",
-        spriteKey: "boss32",
-        speed: 40,
-        hurtRadius: 65,
-        mechanics: [
-            Boss32MechA,
-            Boss32MechB,
-            Boss32MechC,
-        ]
-    },
-    {
-        name: "Imp",
-        level: "blight",
-        spriteKey: "boss33",
-        speed: 110,
-        hurtRadius: 55,
-        mechanics: [
-            Boss33MechA,
-            Boss33MechB,
-            Boss33MechC,
-        ]
-    },
+    }
 ]
