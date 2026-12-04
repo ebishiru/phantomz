@@ -6,7 +6,7 @@ import DirectionIndicator from "../entities/DirectionIndicator";
 export default class Boss34MechC extends BossMechanic {
 
     config = {
-        id: "cone-medium-boss",
+        id: "two-lines-boss-one-player",
         name: "Tentacle Lashes",
         castTime: 1200,
         castDuration: 1200,

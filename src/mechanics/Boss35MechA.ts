@@ -9,7 +9,7 @@ export default class Boss35MechA extends BossMechanic {
         id: "line-rotating-conal",
         name: "Thrust and Twist",
         castTime: 1000,
-        castDuration: 1400,
+        castDuration: 1200,
         cooldown: 2000,
         showCastBar: false,
         damage: 20,
