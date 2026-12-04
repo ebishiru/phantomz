@@ -104,6 +104,7 @@ import Boss34MechB from "../mechanics/Boss34MechB";
 import Boss34MechC from "../mechanics/Boss34MechC";
 import Boss35MechA from "../mechanics/Boss35MechA";
 import Boss35MechB from "../mechanics/Boss35MechB";
+import Boss35MechC from "../mechanics/Boss35MechC";
 
 export const Bosses = [
 
@@ -533,7 +534,7 @@ export const Bosses = [
         mechanics: [
             Boss35MechA,
             Boss35MechB,
-            // Boss35MechC,
+            Boss35MechC,
         ]
     },
     {

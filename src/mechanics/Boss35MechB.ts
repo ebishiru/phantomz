@@ -30,7 +30,7 @@ export default class Boss35MechB extends BossMechanic {
         //Pick two angles for two conal telegraphs
         this.telegraphAngles = Phaser.Utils.Array.Shuffle(this.angles).slice(0, 2)
 
-        //Randomize if angles are shifted by 90degrees or not
+        //Randomize if angles are shifted by 45degrees or not
         this.angleMod = Phaser.Math.RND.pick([0, Math.PI / 4])
         this.telegraphAngles = this.telegraphAngles.map(
             angle => angle + this.angleMod
