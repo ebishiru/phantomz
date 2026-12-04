@@ -477,54 +477,54 @@ export const Bosses = [
     },
 
     //BLIGHT BOSSES
-    // {
-    //     name: "Grizzly",
-    //     level: "blight",
-    //     spriteKey: "boss31",
-    //     speed: 80,
-    //     hurtRadius: 65,
-    //     mechanics: [
-    //         Boss31MechA,
-    //         Boss31MechB,
-    //         Boss31MechC,
-    //     ]
-    // },
-    // {
-    //     name: "Treant",
-    //     level: "blight",
-    //     spriteKey: "boss32",
-    //     speed: 40,
-    //     hurtRadius: 65,
-    //     mechanics: [
-    //         Boss32MechA,
-    //         Boss32MechB,
-    //         Boss32MechC,
-    //     ]
-    // },
-    // {
-    //     name: "Imp",
-    //     level: "blight",
-    //     spriteKey: "boss33",
-    //     speed: 110,
-    //     hurtRadius: 55,
-    //     mechanics: [
-    //         Boss33MechA,
-    //         Boss33MechB,
-    //         Boss33MechC,
-    //     ]
-    // },
-    // {
-    //     name: "Beholder",
-    //     level: "blight",
-    //     spriteKey: "boss34",
-    //     speed: 80,
-    //     hurtRadius: 60,
-    //     mechanics: [
-    //         Boss34MechA,
-    //         Boss34MechB,
-    //         Boss34MechC,
-    //     ]
-    // },
+    {
+        name: "Grizzly",
+        level: "blight",
+        spriteKey: "boss31",
+        speed: 80,
+        hurtRadius: 65,
+        mechanics: [
+            Boss31MechA,
+            Boss31MechB,
+            Boss31MechC,
+        ]
+    },
+    {
+        name: "Treant",
+        level: "blight",
+        spriteKey: "boss32",
+        speed: 40,
+        hurtRadius: 65,
+        mechanics: [
+            Boss32MechA,
+            Boss32MechB,
+            Boss32MechC,
+        ]
+    },
+    {
+        name: "Imp",
+        level: "blight",
+        spriteKey: "boss33",
+        speed: 110,
+        hurtRadius: 55,
+        mechanics: [
+            Boss33MechA,
+            Boss33MechB,
+            Boss33MechC,
+        ]
+    },
+    {
+        name: "Beholder",
+        level: "blight",
+        spriteKey: "boss34",
+        speed: 80,
+        hurtRadius: 60,
+        mechanics: [
+            Boss34MechA,
+            Boss34MechB,
+            Boss34MechC,
+        ]
+    },
     {
         name: "Green Knight",
         level: "blight",

@@ -17,7 +17,7 @@ export default class Boss31MechC extends BossMechanic {
         width: 100,
     }
 
-    coneAngle = Math.PI / 2
+    coneAngle = Math.PI / 4
 
     onCastStart() {
         const angle = Phaser.Math.Angle.Between(
