@@ -105,6 +105,8 @@ import Boss34MechC from "../mechanics/Boss34MechC";
 import Boss35MechA from "../mechanics/Boss35MechA";
 import Boss35MechB from "../mechanics/Boss35MechB";
 import Boss35MechC from "../mechanics/Boss35MechC";
+import Boss36MechA from "../mechanics/Boss36MechA";
+import Boss36MechB from "../mechanics/Boss36MechB";
 
 export const Bosses = [
 
@@ -477,66 +479,66 @@ export const Bosses = [
     },
 
     //BLIGHT BOSSES
-    {
-        name: "Grizzly",
-        level: "blight",
-        spriteKey: "boss31",
-        speed: 80,
-        hurtRadius: 65,
-        mechanics: [
-            Boss31MechA,
-            Boss31MechB,
-            Boss31MechC,
-        ]
-    },
-    {
-        name: "Treant",
-        level: "blight",
-        spriteKey: "boss32",
-        speed: 40,
-        hurtRadius: 65,
-        mechanics: [
-            Boss32MechA,
-            Boss32MechB,
-            Boss32MechC,
-        ]
-    },
-    {
-        name: "Imp",
-        level: "blight",
-        spriteKey: "boss33",
-        speed: 110,
-        hurtRadius: 55,
-        mechanics: [
-            Boss33MechA,
-            Boss33MechB,
-            Boss33MechC,
-        ]
-    },
-    {
-        name: "Beholder",
-        level: "blight",
-        spriteKey: "boss34",
-        speed: 80,
-        hurtRadius: 60,
-        mechanics: [
-            Boss34MechA,
-            Boss34MechB,
-            Boss34MechC,
-        ]
-    },
-    {
-        name: "Green Knight",
-        level: "blight",
-        spriteKey: "boss35",
-        speed: 100,
-        hurtRadius: 70,
-        mechanics: [
-            Boss35MechA,
-            Boss35MechB,
-            Boss35MechC,
-        ]
-    },
+    // {
+    //     name: "Grizzly",
+    //     level: "blight",
+    //     spriteKey: "boss31",
+    //     speed: 80,
+    //     hurtRadius: 65,
+    //     mechanics: [
+    //         Boss31MechA,
+    //         Boss31MechB,
+    //         Boss31MechC,
+    //     ]
+    // },
+    // {
+    //     name: "Treant",
+    //     level: "blight",
+    //     spriteKey: "boss32",
+    //     speed: 40,
+    //     hurtRadius: 65,
+    //     mechanics: [
+    //         Boss32MechA,
+    //         Boss32MechB,
+    //         Boss32MechC,
+    //     ]
+    // },
+    // {
+    //     name: "Imp",
+    //     level: "blight",
+    //     spriteKey: "boss33",
+    //     speed: 110,
+    //     hurtRadius: 55,
+    //     mechanics: [
+    //         Boss33MechA,
+    //         Boss33MechB,
+    //         Boss33MechC,
+    //     ]
+    // },
+    // {
+    //     name: "Beholder",
+    //     level: "blight",
+    //     spriteKey: "boss34",
+    //     speed: 80,
+    //     hurtRadius: 60,
+    //     mechanics: [
+    //         Boss34MechA,
+    //         Boss34MechB,
+    //         Boss34MechC,
+    //     ]
+    // },
+    // {
+    //     name: "Green Knight",
+    //     level: "blight",
+    //     spriteKey: "boss35",
+    //     speed: 100,
+    //     hurtRadius: 70,
+    //     mechanics: [
+    //         Boss35MechA,
+    //         Boss35MechB,
+    //         Boss35MechC,
+    //     ]
+    // },
     {
         name: "Bear King",
         level: "blight",
@@ -544,8 +546,8 @@ export const Bosses = [
         speed: 90,
         hurtRadius: 65,
         mechanics: [
-            // Boss36MechA,
-            // Boss36MechB,
+            Boss36MechA,
+            Boss36MechB,
             // Boss36MechC,
         ]
     },

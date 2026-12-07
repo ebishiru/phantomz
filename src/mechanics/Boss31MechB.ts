@@ -6,7 +6,7 @@ export default class Boss31MechB extends BossMechanic {
 
     config = {
         id: "rectangle-random-two-quadrants",
-        name: "Thunder Pillars",
+        name: "Thunderous Totems",
         castTime: 1200,
         castDuration: 1200,
         cooldown: 3000,
