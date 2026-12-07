@@ -1,4 +1,3 @@
-import Phaser from "phaser";
 import RectangleTelegraph from "../entities/RectangleTelegraph";
 import WallIndicator from "../entities/WallIndicator";
 import BossMechanic from "./BossMechanic";

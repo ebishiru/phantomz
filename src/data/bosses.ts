@@ -108,6 +108,7 @@ import Boss35MechC from "../mechanics/Boss35MechC";
 import Boss36MechA from "../mechanics/Boss36MechA";
 import Boss36MechB from "../mechanics/Boss36MechB";
 import Boss36MechC from "../mechanics/Boss36MechC";
+import Boss37MechA from "../mechanics/Boss37MechA";
 
 export const Bosses = [
 
@@ -540,18 +541,18 @@ export const Bosses = [
     //         Boss35MechC,
     //     ]
     // },
-    {
-        name: "Bear King",
-        level: "blight",
-        spriteKey: "boss36",
-        speed: 90,
-        hurtRadius: 65,
-        mechanics: [
-            Boss36MechA,
-            Boss36MechB,
-            Boss36MechC,
-        ]
-    },
+    // {
+    //     name: "Bear King",
+    //     level: "blight",
+    //     spriteKey: "boss36",
+    //     speed: 90,
+    //     hurtRadius: 65,
+    //     mechanics: [
+    //         Boss36MechA,
+    //         Boss36MechB,
+    //         Boss36MechC,
+    //     ]
+    // },
     {
         name: "Elderbark",
         level: "blight",
@@ -559,7 +560,7 @@ export const Bosses = [
         speed: 40,
         hurtRadius: 60,
         mechanics: [
-            // Boss37MechA,
+            Boss37MechA,
             // Boss37MechB,
             // Boss37MechC,
         ]
