@@ -5,7 +5,7 @@ import RectangleTelegraph from "../entities/RectangleTelegraph";
 export default class Boss38MechB extends BossMechanic {
 
     config = {
-        id: "four-pickup-roomwide",
+        id: "three-pickup-roomwide",
         name: "Sacred Offerings",
         castTime: 2900,
         castDuration: 2900,
@@ -32,7 +32,7 @@ export default class Boss38MechB extends BossMechanic {
             { x: bounds.x + bounds.width * 3/4, y: bounds.y + bounds.height * 3/4 }
         ]
         const shuffledLocations = Phaser.Utils.Array.Shuffle(locations)
-        const spawnLocations = shuffledLocations.slice(0, 4)
+        const spawnLocations = shuffledLocations.slice(0, 3)
 
         //Spawn pickups
         spawnLocations.forEach((location) => {

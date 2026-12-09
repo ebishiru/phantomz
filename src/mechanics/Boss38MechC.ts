@@ -202,7 +202,7 @@ export default class Boss38MechC extends BossMechanic {
     }
 
     spawnMinion(direction: "north" | "south" | "east" | "west", x: number, y: number) {
-        const minion = this.scene.physics.add.sprite(x, y, "boss33-minion")
+        const minion = this.scene.physics.add.sprite(x, y, "boss38-minion")
         minion.setScale(3)
         minion.setOffset(0, 0)
         minion.setAlpha(0)
