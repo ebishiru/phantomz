@@ -220,12 +220,4 @@ export default class Boss33MechC extends BossMechanic {
 
         this.minionOverlaps.push(overlap)
     }
-
-    destroy() {
-        // this.indicators.forEach(i => i.destroy())
-        // this.minions.forEach(m => m.destroy())
-        // this.minionChecks.forEach(c => c.remove())
-        // this.minionOverlaps.forEach(o => o.destroy())
-    }
-
 }
