@@ -6,7 +6,7 @@ export default class Boss33MechA extends BossMechanic {
 
     config = {
         id: "plus-cross-alt-set-location",
-        name: "T-rune detonation",
+        name: "T-rune Detonation",
         castTime: 1000,
         castDuration: 1900,
         cooldown: 2000,
@@ -26,9 +26,9 @@ export default class Boss33MechA extends BossMechanic {
         const pattern = Phaser.Utils.Array.GetRandom(patterns)
 
         if (pattern === "T") {
-            this.config.name = "T-rune detonation"
+            this.config.name = "T-rune Detonation"
         } else if (pattern === "X") {
-            this.config.name = "X-rune detonation"
+            this.config.name = "X-rune Detonation"
             angleMod = Math.PI / 4
         }
 

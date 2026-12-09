@@ -62,6 +62,9 @@ export default class Boss33MechB extends BossMechanic {
         })
 
         this.scene.time.delayedCall(this.config.castTime, () => {
+            //Destroy telegraph
+            telegraph.destroy()
+            
             if (this.pickups.length === 0) return
 
             //Deal damage to player if there are pickups remaining
@@ -71,9 +74,6 @@ export default class Boss33MechB extends BossMechanic {
             this.pickups.forEach((pickup) => {
                 pickup.destroy()
             })
-
-            //Destroy telegraph
-            telegraph.destroy()
         })
     }
 

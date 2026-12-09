@@ -18,46 +18,59 @@ export default class Boss37MechA extends BossMechanic {
 
     coneAngle = Math.PI / 3
     coneTelegraphs: ConeTelegraph[] = []
+    pendingTimers: Phaser.Time.TimerEvent[] = []
+    pullTween?: Phaser.Tweens.Tween
+
+    schedule(delay: number, callback: () => void) {
+        const timer = this.scene.time.delayedCall(delay, () => {
+            this.pendingTimers = this.pendingTimers.filter(pendingTimer => pendingTimer !== timer)
+            if (!this.isActive()) return
+            callback()
+        })
+
+        this.pendingTimers.push(timer)
+    }
+
+    isActive() {
+        return this.active && this.boss && this.boss.health > 0
+    }
 
     onCastStart() {
-    //Reset cone telegraphs
-    this.coneTelegraphs.forEach(coneTelegraph => coneTelegraph.destroy())
-    this.coneTelegraphs = []
+        this.coneTelegraphs.forEach(coneTelegraph => coneTelegraph.destroy())
+        this.coneTelegraphs = []
 
-    const angle = Phaser.Math.Angle.Between(
-        this.boss.x,
-        this.boss.y,
-        this.player.x,
-        this.player.y
-    )
+        const angle = Phaser.Math.Angle.Between(
+            this.boss.x,
+            this.boss.y,
+            this.player.x,
+            this.player.y
+        )
 
-    //Pull Player towards boss
-    this.scene.tweens.add({
-        targets: this.player,
-        x: this.boss.x,
-        y: this.boss.y,
-        duration: 200,
-        ease: "Sine.easeInOut",
-        onComplete: () => {
-            this.scene.time.delayedCall(100, () => {
-                //Draw Cone Telegraphs
-                for (let i = 0; i < 4; i++) {
-                    const coneTelegraph = new ConeTelegraph(
-                        this.scene,
-                        this.boss.x,
-                        this.boss.y,
-                        angle + (i * Math.PI / 2),
-                        this.config.range,
-                        this.coneAngle
-                    )
-                    this.coneTelegraphs.push(coneTelegraph)
-                }
-            })
-        }
-    })    
+        this.pullTween = this.scene.tweens.add({
+            targets: this.player,
+            x: this.boss.x,
+            y: this.boss.y,
+            duration: 200,
+            ease: "Sine.easeInOut",
+            onComplete: () => {
+                if (!this.isActive()) return
+                this.schedule(100, () => {
+                    for (let i = 0; i < 4; i++) {
+                        const coneTelegraph = new ConeTelegraph(
+                            this.scene,
+                            this.boss.x,
+                            this.boss.y,
+                            angle + (i * Math.PI / 2),
+                            this.config.range,
+                            this.coneAngle
+                        )
+                        this.coneTelegraphs.push(coneTelegraph)
+                    }
+                })
+            }
+        })
 
-    this.scene.time.delayedCall(this.config.castTime, () => {
-        if (!this.boss || this.boss.health <= 0 ||!this.active) return
+        this.schedule(this.config.castTime, () => {
         //Check hit for each cone telegraph
         const dist = Phaser.Math.Distance.Between(
             this.boss.x,
@@ -96,8 +109,7 @@ export default class Boss37MechA extends BossMechanic {
             this.coneTelegraphs.push(coneTelegraph)
         }
 
-        this.scene.time.delayedCall(800, () => {
-            if (!this.boss || this.boss.health <= 0 ||!this.active) return
+        this.schedule(800, () => {
             //Check hit for each cone telegraph
             const dist = Phaser.Math.Distance.Between(
                 this.boss.x,
@@ -136,8 +148,7 @@ export default class Boss37MechA extends BossMechanic {
                 this.coneTelegraphs.push(coneTelegraph)
             }
 
-            this.scene.time.delayedCall(800, () => {
-                if (!this.boss || this.boss.health <= 0 ||!this.active) return
+            this.schedule(800, () => {
                 //Check hit for each cone telegraph
                 const dist = Phaser.Math.Distance.Between(
                     this.boss.x,
@@ -176,7 +187,12 @@ checkHit(telegraph: ConeTelegraph, dist: number, angle: number) {
 }
 
 destroy() {
+    this.pendingTimers.forEach(timer => timer.remove(false))
+    this.pendingTimers = []
+    this.pullTween?.stop()
+    this.pullTween = undefined
     this.coneTelegraphs.forEach(coneTelegraph => coneTelegraph.destroy())
     this.coneTelegraphs = []
+    super.destroy()
 }
 }
