@@ -84,13 +84,14 @@ export default class Boss28MechA extends BossMechanic {
         const pr = this.player.hurtboxRadius
 
         const lineLen = Phaser.Math.Distance.Between(this.startX, this.startY, this.endX, this.endY)
-        const t = Phaser.Math.Clamp(((px - this.startX) * (this.endX - this.startX) + (py - this.startY) * (this.endY - this.startY)) / (lineLen * lineLen), 0, 1)
-        const closestX = this.startX + t * (this.endX - this.startX)
-        const closestY = this.startY + t * (this.endY - this.startY)
+        const directionX = (this.endX - this.startX) / lineLen
+        const directionY = (this.endY - this.startY) / lineLen
+        const playerOffsetX = px - this.startX
+        const playerOffsetY = py - this.startY
+        const forwardDistance = playerOffsetX * directionX + playerOffsetY * directionY
+        const sideDistance = Math.abs(playerOffsetX * directionY - playerOffsetY * directionX)
 
-        const distanceToLine = Phaser.Math.Distance.Between(px, py, closestX, closestY)
-
-        if (distanceToLine <= pr + this.config.width / 2) {
+        if (forwardDistance >= 0 && forwardDistance <= lineLen + pr && sideDistance <= pr + this.config.width / 2) {
             this.player.takeDamage(this.config.damage)
         }
 
@@ -130,17 +131,14 @@ export default class Boss28MechA extends BossMechanic {
                 const lineLength = Phaser.Math.Distance.Between(startX, startY, endX, endY)
                 if (lineLength === 0) return false
 
-                const hitT = Phaser.Math.Clamp(
-                    ((playerX - startX) * (endX - startX) + (playerY - startY) * (endY - startY)) / (lineLength * lineLength),
-                    0,
-                    1
-                )
+                const directionX = (endX - startX) / lineLength
+                const directionY = (endY - startY) / lineLength
+                const playerOffsetX = playerX - startX
+                const playerOffsetY = playerY - startY
+                const forwardDistance = playerOffsetX * directionX + playerOffsetY * directionY
+                const sideDistance = Math.abs(playerOffsetX * directionY - playerOffsetY * directionX)
 
-                const projectedX = startX + hitT * (endX - startX)
-                const projectedY = startY + hitT * (endY - startY)
-                const projectedDistance = Phaser.Math.Distance.Between(playerX, playerY, projectedX, projectedY)
-
-                return projectedDistance <= playerRadius + this.config.width / 2
+                return forwardDistance >= 0 && forwardDistance <= lineLength + playerRadius && sideDistance <= playerRadius + this.config.width / 2
             }
 
             const hit = [

@@ -80,16 +80,14 @@ export default class Boss34MechC extends BossMechanic {
                 const pr = this.player.hurtboxRadius
 
                 const lineLen = Phaser.Math.Distance.Between(startX, startY, endX, endY)
-                const t = Phaser.Math.Clamp(
-                    ((px - startX) * (endX - startX) + (py - startY) * (endY - startY)) / (lineLen * lineLen),
-                    0,
-                    1,
-                )
-                const closestX = startX + t * (endX - startX)
-                const closestY = startY + t * (endY - startY)
-                const distanceToLine = Phaser.Math.Distance.Between(px, py, closestX, closestY)
+                const directionX = (endX - startX) / lineLen
+                const directionY = (endY - startY) / lineLen
+                const playerOffsetX = px - startX
+                const playerOffsetY = py - startY
+                const forwardDistance = playerOffsetX * directionX + playerOffsetY * directionY
+                const sideDistance = Math.abs(playerOffsetX * directionY - playerOffsetY * directionX)
 
-                return distanceToLine <= pr + telegraph.width / 2
+                return forwardDistance >= 0 && forwardDistance <= lineLen + pr && sideDistance <= pr + telegraph.width / 2
             })
 
             if (playerHit) {
