@@ -112,6 +112,7 @@ import Boss37MechA from "../mechanics/Boss37MechA";
 import Boss37MechB from "../mechanics/Boss37MechB";
 import Boss37MechC from "../mechanics/Boss37MechC";
 import Boss38MechA from "../mechanics/Boss38MechA";
+import Boss38MechB from "../mechanics/Boss38MechB";
 
 export const Bosses = [
 
@@ -576,7 +577,7 @@ export const Bosses = [
         hurtRadius: 60,
         mechanics: [
             Boss38MechA,
-            // Boss38MechB,
+            Boss38MechB,
             // Boss38MechC,
         ]
     },
