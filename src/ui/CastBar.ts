@@ -37,4 +37,8 @@ export default class CastBar {
         this.bg.setPosition(x, y)
         this.fill.setPosition(x - this.width / 2, y)
     }
+
+    update(target: Phaser.GameObjects.Sprite) {
+        this.setPosition(target.x, target.y - 60)
+    }
 }

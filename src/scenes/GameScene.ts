@@ -180,6 +180,7 @@ export default class GameScene extends Phaser.Scene {
         // Boss update
         if (this.bossManager.boss) {
             this.bossManager.boss.update(this.player);
+            this.bossManager.castBar?.update(this.bossManager.boss)
             this.bossManager.bossHealthBar?.draw();
 
             if (this.bossManager.boss.health <= 0) {
