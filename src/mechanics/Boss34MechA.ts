@@ -24,7 +24,7 @@ export default class Boss34MechA extends BossMechanic {
         
         //Spawn source
         const source = this.scene.physics.add.sprite(spawnX, spawnY, "boss34-source")
-        source.setScale(4)
+        source.setScale(3)
         source.setOffset(0, 0)
         source.setAlpha(0)
         source.setCollideWorldBounds(true)

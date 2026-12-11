@@ -115,6 +115,8 @@ import Boss38MechA from "../mechanics/Boss38MechA";
 import Boss38MechB from "../mechanics/Boss38MechB";
 import Boss38MechC from "../mechanics/Boss38MechC";
 import Boss39MechA from "../mechanics/Boss39MechA";
+import Boss39MechB from "../mechanics/Boss39MechB";
+import Boss39MechC from "../mechanics/Boss39MechC";
 
 export const Bosses = [
 
@@ -336,7 +338,7 @@ export const Bosses = [
         mechanics: [
             Boss18MechA,
             Boss18MechB,
-            Boss18MechC
+            Boss18MechC,
         ]
     },
     {
@@ -591,8 +593,8 @@ export const Bosses = [
         hurtRadius: 50,
         mechanics: [
             Boss39MechA,
-            // Boss39MechB,
-            // Boss39MechC,
+            Boss39MechB,
+            Boss39MechC,
         ]
     },
     {

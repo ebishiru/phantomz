@@ -35,6 +35,21 @@ export default class Boss18MechA extends BossMechanic {
             this.innerRadius * 2,
         )
 
+        //Draw stack icon
+        const stackIcon = this.scene.add.sprite(centerX, centerY - 25, "stackarrow-icon")
+        stackIcon.setOrigin(0.5, 1)
+        stackIcon.setScale(1.5)
+        stackIcon.setDepth(20)
+        
+        this.scene.tweens.add({
+            targets: stackIcon,
+            y: centerY,
+            alpha: { from: 1, to: 0.25},
+            duration: 300,
+            repeat: -1,
+            ease: "Sine.easeInOut",
+        })
+
         this.scene.time.delayedCall(this.config.castTime - 300, () => {
             if (!this.boss || this.boss.health <= 0 || !this.active) return
 
@@ -49,6 +64,7 @@ export default class Boss18MechA extends BossMechanic {
         })
 
         this.scene.time.delayedCall(this.config.castTime, () => {
+            stackIcon.destroy()
             if (!this.boss || this.boss.health <= 0 || !this.active) return
 
             //Check hit
