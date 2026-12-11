@@ -114,6 +114,7 @@ import Boss37MechC from "../mechanics/Boss37MechC";
 import Boss38MechA from "../mechanics/Boss38MechA";
 import Boss38MechB from "../mechanics/Boss38MechB";
 import Boss38MechC from "../mechanics/Boss38MechC";
+import Boss39MechA from "../mechanics/Boss39MechA";
 
 export const Bosses = [
 
@@ -570,18 +571,18 @@ export const Bosses = [
     //         Boss37MechC,
     //     ]
     // },
-    {
-        name: "Devilspawn",
-        level: "blight",
-        spriteKey: "boss38",
-        speed: 115,
-        hurtRadius: 60,
-        mechanics: [
-            Boss38MechA,
-            Boss38MechB,
-            Boss38MechC,
-        ]
-    },
+    // {
+    //     name: "Devilspawn",
+    //     level: "blight",
+    //     spriteKey: "boss38",
+    //     speed: 115,
+    //     hurtRadius: 60,
+    //     mechanics: [
+    //         Boss38MechA,
+    //         Boss38MechB,
+    //         Boss38MechC,
+    //     ]
+    // },
     {
         name: "Overlord",
         level: "blight",
@@ -589,7 +590,7 @@ export const Bosses = [
         speed: 80,
         hurtRadius: 50,
         mechanics: [
-            // Boss39MechA,
+            Boss39MechA,
             // Boss39MechB,
             // Boss39MechC,
         ]
