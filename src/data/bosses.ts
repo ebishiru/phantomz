@@ -119,6 +119,7 @@ import Boss39MechB from "../mechanics/Boss39MechB";
 import Boss39MechC from "../mechanics/Boss39MechC";
 import Boss40MechA from "../mechanics/Boss40MechA";
 import Boss40MechB from "../mechanics/Boss40MechB";
+import Boss40MechC from "../mechanics/Boss40MechC";
 
 export const Bosses = [
 
@@ -606,9 +607,9 @@ export const Bosses = [
         speed: 80,
         hurtRadius: 60,
         mechanics: [
-            // Boss40MechA,
+            Boss40MechA,
             Boss40MechB,
-            // Boss40MechC,
+            Boss40MechC,
         ]
     },
 ]
