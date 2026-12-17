@@ -191,4 +191,16 @@ export const skills = [
             text: "Score 5000 pts in tower.",
         }
     },
+    {
+        key: "eject",
+        name: "Eject",
+        iconKey: "eject-icon",
+        desc: "Dash to the boss, then launch yourself away.",
+        upgrades: upgrades.eject,
+        // unlock: {
+        //     type: "bossKills",
+        //     value: { boss35: 1 },
+        //     text: "Defeat Green Knight. (blight)",
+        // }
+    }
 ]

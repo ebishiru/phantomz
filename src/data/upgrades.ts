@@ -220,4 +220,15 @@ export const upgrades = {
             apply: (skill: Skill) => skill.buffCooldown(1000)
         }
     ],
+
+    eject: [
+        {
+            desc: "Damage +7",
+            apply: (skill: Skill) => skill.buffDamage(7)
+        },
+        {
+            desc: "Cooldown reduced by 700ms",
+            apply: (skill: Skill) => skill.buffCooldown(700)
+        }
+    ],
 }
