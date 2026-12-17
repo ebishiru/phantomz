@@ -69,7 +69,7 @@ export default class GameOverScene extends Phaser.Scene {
     }
 
     createGameOverText(x: number, y: number, reason?: string) {
-        const text = reason === "time" ? "TIME OVER" : "SOUL LOST"
+        const text = reason === "time" ? "STAGE CLEARED" : "SOUL LOST"
         const gameOverText = this.add.text(x, y, text, {
             fontSize: "48px",
             fontFamily: `Georgia, serif`,

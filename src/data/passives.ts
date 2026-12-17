@@ -15,10 +15,10 @@ export const passives = [
         key: "strength",
         name: "Power",
         iconKey: "strength-icon",
-        desc: "Deal an extra +2 damage to all skills.",
+        desc: "Deal an extra +1 damage to all skills.",
         maxLevel: 5,
         apply: (player: any) => {
-            player.statModifiers.flatDamage += 2
+            player.statModifiers.flatDamage += 1
         }
     },
     {
@@ -124,6 +124,36 @@ export const passives = [
             type: "bossKills",
             value: { boss30: 1 },
             text: "Defeat Arisen Knight. (tower)",
+        }
+    },
+    {
+        key: "regen",
+        name: "Regen",
+        iconKey: "regen-icon",
+        desc: "Replenish an additional 1 HP every 10s.",
+        maxLevel: 5,
+        apply: (player: any) => {
+            player.statModifiers.regenLevel += 1
+        },
+        unlock: {
+            type: "blightTotalScore",
+            value: 1000,
+            text: "Score 1000 pts in blight.",
+        }
+    },
+    {
+        key: "might",
+        name: "Might",
+        iconKey: "might-icon",
+        desc: "Increase all skill damage by 4%.",
+        maxLevel: 5,
+        apply: (player: any) => {
+            player.statModifiers.mightLevel += 1
+        },
+        unlock: {
+            type: "bossKills",
+            value: { boss40: 1 },
+            text: "Defeat Elder Knight. (blight)",
         }
     }
 ]

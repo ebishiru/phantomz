@@ -26,6 +26,8 @@ export default class Player extends Phaser.Physics.Arcade.Sprite {
         echoChance: 0, 
         gourmetLevel: 0,
         desperationLevel: 0,
+        regenLevel: 0,
+        mightLevel: 0,
     }
 
     skills: any[] = []

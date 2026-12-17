@@ -65,6 +65,8 @@ export default class LevelSelect extends Phaser.Scene {
                 isLocked = this.saveManager.getHiScore("cave") < 1500
             } else if (key === "tower") {
                 isLocked = this.saveManager.getHiScore("snow") < 1500
+            } else if (key === "blight") {
+                isLocked = this.saveManager.getHiScore("tower") < 1500
             }
 
             levelLocked[key] = isLocked
@@ -90,6 +92,9 @@ export default class LevelSelect extends Phaser.Scene {
                         break
                     case "tower":
                         requiredLevel = "Snow"
+                        break
+                    case "blight":
+                        requiredLevel = "Tower"
                         break
                     default:
                         requiredLevel = "previous level"

@@ -93,6 +93,8 @@ export default class Skill {
         const mods = this.player.statModifiers;
         let final = (this.damage + mods.flatDamage) * mods.damageMultiplier;
 
+        final *= 1 + (mods.mightLevel ?? 0) * 0.04;
+
         if (this.player.isDesperationActive && this.player.isDesperationActive()) {
             final *= 1.5;
         }
@@ -103,7 +105,7 @@ export default class Skill {
             if (boss.health / boss.maxHealth <= threshold) final *= 1.25;
         }
 
-        return final * this.echoDamageMultiplier;
+        return Math.round(final) * this.echoDamageMultiplier;
     }
 
     getCooldown() {

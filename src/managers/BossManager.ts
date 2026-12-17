@@ -115,13 +115,18 @@ export default class BossManager {
             }
         });
 
-        //healing passive +1 every 10seconds
+        //healing passive +1 every 10seconds, increases by 1 per regenlevel
         this.scene.time.addEvent({
             delay: 10000,
             loop: true,
             callback: () => {
                 if (this.player && this.player.health < this.player.maxHealth) {
-                    this.player.health += 1
+                    const healAmount = 1 + (this.player?.statModifiers?.regenLevel ?? 0)
+
+                    this.player.health = Math.min(
+                        this.player.health + healAmount,
+                        this.player.maxHealth
+                    )
                 }
             }
         })

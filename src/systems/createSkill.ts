@@ -48,6 +48,9 @@ export function createSkill(
         case "blitzkrieg": return new BlitzkriegSkill(scene, player)
         case "kraken": return new KrakenSkill(scene, player)
         case "nexus": return new NexusSkill(scene, player)
+        // case "eject" : return new EjectSkill(scene, player)
+        // case "icicles" : return new IciclesSkill(scene, player)
+        // case "libra" : return new LibraSkill(scene, player)
         default: return null
     }
 }

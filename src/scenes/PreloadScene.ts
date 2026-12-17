@@ -97,6 +97,9 @@ export default class PreloadScene extends Phaser.Scene {
             "blitzkrieg",
             "kraken",
             "nexus",
+            "eject",
+            "icicles",
+            "libra",
         ]
 
         skillKeys.forEach(key => {
@@ -116,6 +119,7 @@ export default class PreloadScene extends Phaser.Scene {
         this.load.image("quasar3-vfx", "./assets/quasar3-vfx.png")            //BEAM RING VFX
         this.load.image("kraken2-vfx", "./assets/kraken2-vfx.png")            //AOE VFX
         this.load.image("nexus2-vfx", "./assets/nexus2-vfx.png")              //BEAM VFX
+        this.load.image("icicles2-vfx", "./assets/icicles2-vfx.png")          //CAST ICON
     }
 
     loadPassives() {
@@ -130,6 +134,8 @@ export default class PreloadScene extends Phaser.Scene {
             "echo",
             "gourmet",
             "desperation",
+            "regen",
+            "might",
         ]
 
         passiveKeys.forEach(key => {
